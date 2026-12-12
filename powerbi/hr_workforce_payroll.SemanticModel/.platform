@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "hr_workforce_payroll"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "dc581330-8b63-4801-8866-d36b3643a2a8"
+  }
+}

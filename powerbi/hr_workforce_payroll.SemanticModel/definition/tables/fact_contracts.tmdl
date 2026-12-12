@@ -1,0 +1,95 @@
+table fact_contracts
+	lineageTag: 5f32c6e8-5d0a-5d10-a4cd-f827bff497f8
+
+	column contract_id
+		dataType: string
+		isKey
+		lineageTag: c2414c89-d624-503c-ab53-e07205ed1921
+		summarizeBy: none
+		sourceColumn: contract_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column employee_id
+		dataType: string
+		lineageTag: a38a7361-a45a-5d4b-a5aa-2884fe9bda8e
+		summarizeBy: none
+		sourceColumn: employee_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column contract_type
+		dataType: string
+		lineageTag: 131f1133-6d85-599a-bce6-374e38771b35
+		summarizeBy: none
+		sourceColumn: contract_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f5a367db-143f-57bd-9082-18af0e6dbbe3
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation SummarizationSetBy = Automatic
+		annotation UnderlyingDateTimeDataType = Date
+
+	column end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a0b35525-a8b4-5bc0-93ac-4a921d4bca48
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation SummarizationSetBy = Automatic
+		annotation UnderlyingDateTimeDataType = Date
+
+	column base_salary_rm
+		dataType: int64
+		formatString: "RM "#,##0
+		lineageTag: 48c4d895-1a7f-5397-ab02-950cb33b1ad4
+		summarizeBy: none
+		sourceColumn: base_salary_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column allowance_rm
+		dataType: int64
+		formatString: "RM "#,##0
+		lineageTag: fcacf385-3c4f-5601-8666-0e1458432686
+		summarizeBy: none
+		sourceColumn: allowance_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_to_expiry
+		dataType: int64
+		formatString: 0
+		lineageTag: edb4c5d3-9a64-54f8-a2f8-fd6a56844476
+		summarizeBy: none
+		sourceColumn: days_to_expiry
+
+		annotation SummarizationSetBy = Automatic
+
+	column contract_status
+		dataType: string
+		lineageTag: b0b4df49-42f7-5743-aac6-b07d2e7b0c4c
+		summarizeBy: none
+		sourceColumn: contract_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_contracts = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "\fact_contracts.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"contract_id", type text}, {"employee_id", type text}, {"contract_type", type text}, {"start_date", type date}, {"end_date", type date}, {"base_salary_rm", Int64.Type}, {"allowance_rm", Int64.Type}, {"days_to_expiry", Int64.Type}, {"contract_status", type text}})
+			in
+				#"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Table

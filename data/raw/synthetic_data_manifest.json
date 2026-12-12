@@ -1,0 +1,38 @@
+{
+  "synthetic_disclaimer": "100% SYNTHETIC Malaysian HR & Graduate Trainee Programme dataset (random seed=42). No real individuals or confidential employer data.",
+  "payroll_disclaimer": "Simplified illustrative payroll (13% employer estimate / 11% employee estimate). NOT legally compliant Malaysian KWSP/PERKESO/EIS/LHDN PCB statutory calculations.",
+  "as_of_date": "2026-12-01",
+  "generated_at_utc": "2026-12-11T23:13:28.653769+00:00",
+  "files": [
+    {
+      "file": "dim_date.csv",
+      "rows": 60,
+      "sha256": "2ae13e77c3434c5f8a02bef44cd5a7d6a5d4529421ee5f2120246e75ca0be4d8"
+    },
+    {
+      "file": "dim_departments.csv",
+      "rows": 8,
+      "sha256": "cf0137f0cb6dbbf8f32090d6d8ede265439719337178c8c00a594f68f3b1dcef"
+    },
+    {
+      "file": "dim_employees.csv",
+      "rows": 280,
+      "sha256": "1a57487dc6e689111561d01cd757a0299ccfa33948d87b3c1ae39f8eaa46ed16"
+    },
+    {
+      "file": "fact_contracts.csv",
+      "rows": 280,
+      "sha256": "b0624af406448fa307de45d81ccdb64d09e9d449c0c79640ace2162e43771438"
+    },
+    {
+      "file": "fact_attendance_monthly.csv",
+      "rows": 3789,
+      "sha256": "b248dfa2f0ddf535ad1e9ce04612d3a8e82dc4c4564ba362e0a6071855e433e7"
+    },
+    {
+      "file": "fact_payroll_monthly.csv",
+      "rows": 3789,
+      "sha256": "6090bdcac6be0fe2601e8a9eacba32972e7d542dff3fcebb3109dc131b6393fd"
+    }
+  ]
+}

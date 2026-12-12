@@ -1,0 +1,65 @@
+table dim_departments
+	lineageTag: d6d8b06d-9e57-5582-93c8-004b649ca5da
+
+	column dept_id
+		dataType: string
+		isKey
+		lineageTag: 5f1a3f08-8357-555d-95b1-b7698ac9c348
+		summarizeBy: none
+		sourceColumn: dept_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column dept_name
+		dataType: string
+		lineageTag: 636fa54d-c705-5264-9ad6-db178ad47d94
+		summarizeBy: none
+		sourceColumn: dept_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column cost_center
+		dataType: string
+		lineageTag: 7db90698-e9c3-558f-812e-6563e6af0d69
+		summarizeBy: none
+		sourceColumn: cost_center
+
+		annotation SummarizationSetBy = Automatic
+
+	column division
+		dataType: string
+		lineageTag: 41b7edeb-071c-5ed0-b85b-23d140548a7f
+		summarizeBy: none
+		sourceColumn: division
+
+		annotation SummarizationSetBy = Automatic
+
+	column office_location
+		dataType: string
+		lineageTag: d834e933-d81f-5df0-b3dd-85eec682af3e
+		summarizeBy: none
+		sourceColumn: office_location
+
+		annotation SummarizationSetBy = Automatic
+
+	column annual_budget_rm
+		dataType: int64
+		formatString: "RM "#,##0
+		lineageTag: a00fb530-592f-5501-8867-c96a249ffccc
+		summarizeBy: none
+		sourceColumn: annual_budget_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_departments = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "\dim_departments.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"dept_id", type text}, {"dept_name", type text}, {"cost_center", type text}, {"division", type text}, {"office_location", type text}, {"annual_budget_rm", Int64.Type}})
+			in
+				#"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Table

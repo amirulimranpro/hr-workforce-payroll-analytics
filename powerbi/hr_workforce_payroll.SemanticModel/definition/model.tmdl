@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolderPath","dim_date","dim_departments","dim_employees","fact_contracts","fact_attendance_monthly","fact_payroll_monthly","_Measures"]
+annotation PBI_ProTooling = ["DevMode"]
+annotation PBIDesktopVersion = 2.143.878.0 (25.05)+b20aa3b866ec1b70879135a4e60e4b1301c75b21
+
+ref table dim_date
+ref table dim_departments
+ref table dim_employees
+ref table fact_contracts
+ref table fact_attendance_monthly
+ref table fact_payroll_monthly
+ref table _Measures
+
+ref cultureInfo en-US

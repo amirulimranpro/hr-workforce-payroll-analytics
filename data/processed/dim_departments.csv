@@ -1,0 +1,9 @@
+dept_id,dept_name,cost_center,division,office_location,annual_budget_rm
+D01,Data & Analytics,CC-101,Technology,Kuala Lumpur,2600000
+D02,Software Engineering,CC-102,Technology,Kuala Lumpur,4200000
+D03,IT Infrastructure & Ops,CC-103,Technology,Shah Alam,2300000
+D04,Finance & Accounts,CC-201,Corporate,Kuala Lumpur,1900000
+D05,Human Resources,CC-202,Corporate,Kuala Lumpur,1450000
+D06,Commercial & Sales,CC-301,Commercial,Shah Alam,3100000
+D07,Operations & Supply Chain,CC-302,Operations,Pulau Pinang,2900000
+D08,Risk & Compliance,CC-203,Corporate,Johor Bahru,1600000

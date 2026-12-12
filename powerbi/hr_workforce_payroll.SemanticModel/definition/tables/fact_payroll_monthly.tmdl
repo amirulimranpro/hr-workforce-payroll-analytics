@@ -1,0 +1,132 @@
+table fact_payroll_monthly
+	lineageTag: 98d3713a-69a5-5a22-af94-ab80bf96d070
+
+	column payroll_id
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: c55cf8a2-7eaa-5e7f-95a4-8f8178086442
+		summarizeBy: none
+		sourceColumn: payroll_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column employee_id
+		dataType: string
+		lineageTag: 105095e8-26e9-5903-8d98-2f3851e8f97e
+		summarizeBy: none
+		sourceColumn: employee_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column dept_id
+		dataType: string
+		lineageTag: b8b28a42-7342-5fe4-90b7-6e92e8977b1d
+		summarizeBy: none
+		sourceColumn: dept_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column pay_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b0299403-a5cf-5092-8f9e-38ccffaa4a2d
+		summarizeBy: none
+		sourceColumn: pay_month
+
+		annotation SummarizationSetBy = Automatic
+		annotation UnderlyingDateTimeDataType = Date
+
+	column base_salary_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 0a8b79a1-9eb8-5b85-9e1f-3050225328f8
+		summarizeBy: none
+		sourceColumn: base_salary_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column allowance_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 895c2bc3-73ae-57d6-942b-8703e393d7f7
+		summarizeBy: none
+		sourceColumn: allowance_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column overtime_pay_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 563b69b5-b9a4-5309-afcf-1aed44be6ba6
+		summarizeBy: none
+		sourceColumn: overtime_pay_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column unpaid_leave_deduct_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: f5738268-01e7-5b58-901c-9e8318dcaa2e
+		summarizeBy: none
+		sourceColumn: unpaid_leave_deduct_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column gross_pay_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: c9d4ab62-57f6-5471-985a-51cd6061ef9a
+		summarizeBy: none
+		sourceColumn: gross_pay_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column illustrative_employer_contrib_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 40489d1a-db4f-5ffa-9b12-2325fff3bc98
+		summarizeBy: none
+		sourceColumn: illustrative_employer_contrib_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column illustrative_employee_deduct_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 31ea71ca-df29-5377-aa41-1934b36bca7d
+		summarizeBy: none
+		sourceColumn: illustrative_employee_deduct_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_pay_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: 082be7e3-f4f6-5614-8ff4-da3e1790500d
+		summarizeBy: none
+		sourceColumn: net_pay_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_employer_cost_rm
+		dataType: double
+		formatString: "RM "#,##0.00
+		lineageTag: f5382a23-14c3-5451-a21e-db42bdd37fce
+		summarizeBy: none
+		sourceColumn: total_employer_cost_rm
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_payroll_monthly = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "\fact_payroll_monthly.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"payroll_id", Int64.Type}, {"employee_id", type text}, {"dept_id", type text}, {"pay_month", type date}, {"base_salary_rm", type number}, {"allowance_rm", type number}, {"overtime_pay_rm", type number}, {"unpaid_leave_deduct_rm", type number}, {"gross_pay_rm", type number}, {"illustrative_employer_contrib_rm", type number}, {"illustrative_employee_deduct_rm", type number}, {"net_pay_rm", type number}, {"total_employer_cost_rm", type number}})
+			in
+				#"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Table

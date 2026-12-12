@@ -1,0 +1,106 @@
+table fact_attendance_monthly
+	lineageTag: 7840e526-aa8b-5e45-8d23-6834e1488549
+
+	column attendance_id
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: be7adad0-b14e-5eb4-ad46-01d88730889f
+		summarizeBy: none
+		sourceColumn: attendance_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column employee_id
+		dataType: string
+		lineageTag: 59a302a7-6522-51b4-881b-2652d33de56c
+		summarizeBy: none
+		sourceColumn: employee_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 505d0c52-a190-52ea-a310-98644c9dbcdb
+		summarizeBy: none
+		sourceColumn: month_date
+
+		annotation SummarizationSetBy = Automatic
+		annotation UnderlyingDateTimeDataType = Date
+
+	column working_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 1714a953-5bf5-5ea5-847f-43e9663f14c9
+		summarizeBy: none
+		sourceColumn: working_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_present
+		dataType: int64
+		formatString: 0
+		lineageTag: 57dd881a-963e-5c85-8c2a-7dc9906bf3d4
+		summarizeBy: none
+		sourceColumn: days_present
+
+		annotation SummarizationSetBy = Automatic
+
+	column annual_leave_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 31fb2c45-23c0-5718-84a2-1be6f202cb43
+		summarizeBy: none
+		sourceColumn: annual_leave_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column medical_leave_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 964bbe80-66ec-50b1-bac5-fc5d0fb589dc
+		summarizeBy: none
+		sourceColumn: medical_leave_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column unpaid_leave_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 727bacd2-e264-5396-96c0-30a966dcb85f
+		summarizeBy: none
+		sourceColumn: unpaid_leave_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column overtime_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: 397d8bdc-8a44-57d3-ab84-4a994947eccc
+		summarizeBy: none
+		sourceColumn: overtime_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendance_rate_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: cfe8ef46-64fe-55c4-966d-2e42f486c846
+		summarizeBy: none
+		sourceColumn: attendance_rate_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_attendance_monthly = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(DataFolderPath & "\fact_attendance_monthly.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"attendance_id", Int64.Type}, {"employee_id", type text}, {"month_date", type date}, {"working_days", Int64.Type}, {"days_present", Int64.Type}, {"annual_leave_days", Int64.Type}, {"medical_leave_days", Int64.Type}, {"unpaid_leave_days", Int64.Type}, {"overtime_hours", Int64.Type}, {"attendance_rate_pct", type number}})
+			in
+				#"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Table

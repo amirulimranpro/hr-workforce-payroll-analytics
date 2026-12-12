@@ -1,0 +1,147 @@
+table _Measures
+	lineageTag: 1a2c95ed-e301-53f0-b801-2174e7bfe31a
+
+	measure 'Active Headcount' =
+			CALCULATE(COUNTROWS(dim_employees), dim_employees[status] = "Active")
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: ee0b72ae-9c6e-56dc-928c-13104a9852a0
+
+	measure 'Active Graduate Trainees' =
+			CALCULATE([Active Headcount], dim_employees[employment_type] = "Graduate Trainee")
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: a12594dc-fca2-58b5-ae01-5c8e79446b6f
+
+	measure 'Permanent Headcount' =
+			CALCULATE([Active Headcount], dim_employees[employment_type] = "Permanent")
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: 94354b69-5698-5697-88ea-fbea61304c78
+
+	measure 'Fixed-Term Headcount' =
+			CALCULATE([Active Headcount], dim_employees[employment_type] = "Fixed-Term Contract")
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: b4c80914-da79-56a4-b45a-8f9c1d6aa07d
+
+	measure 'Paid Headcount (Monthly)' =
+			VAR LatestM = MAX(fact_payroll_monthly[pay_month])
+			RETURN
+			IF(NOT ISBLANK(LatestM), CALCULATE(DISTINCTCOUNT(fact_payroll_monthly[employee_id]), fact_payroll_monthly[pay_month] = LatestM))
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: b480bff5-0ee8-5b1b-9d7e-9824901459a7
+
+	measure 'Annual Turnover 2026 (%)' =
+			VAR Exits26 = CALCULATE(COUNTROWS(dim_employees), YEAR(dim_employees[termination_date]) = 2026)
+			VAR AvgHC = AVERAGEX(CALCULATETABLE(VALUES(fact_payroll_monthly[pay_month]), YEAR(fact_payroll_monthly[pay_month]) = 2026), CALCULATE(DISTINCTCOUNT(fact_payroll_monthly[employee_id])))
+			RETURN
+			DIVIDE(Exits26, AvgHC)
+		formatString: 0.0%
+		displayFolder: 01. Workforce
+		lineageTag: 8632662a-bbb1-50c7-8cad-2015d8ffe8ed
+
+	measure 'Trainee Cohort Intake' =
+			CALCULATE(COUNTROWS(dim_employees), KEEPFILTERS(dim_employees[trainee_batch] <> "Non-Trainee"))
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: 95278b43-d3ad-50de-bbc3-59567232dc82
+
+	measure 'Trainee Cohort Active' =
+			CALCULATE(COUNTROWS(dim_employees), KEEPFILTERS(dim_employees[trainee_batch] <> "Non-Trainee"), dim_employees[status] = "Active")
+		formatString: #,##0
+		displayFolder: 01. Workforce
+		lineageTag: 25a23f33-a65d-5eb1-b7fd-de2231da8d95
+
+	measure 'Latest Monthly Gross Payroll' =
+			VAR LatestM = MAX(fact_payroll_monthly[pay_month])
+			RETURN
+			IF(NOT ISBLANK(LatestM), CALCULATE(SUM(fact_payroll_monthly[gross_pay_rm]), fact_payroll_monthly[pay_month] = LatestM))
+		formatString: "RM "#,##0
+		displayFolder: 02. Payroll & Cost
+		lineageTag: 54ba5161-a2ee-5a52-8b34-22d99357ee9f
+
+	measure 'Latest Monthly Employer Cost' =
+			VAR LatestM = MAX(fact_payroll_monthly[pay_month])
+			RETURN
+			IF(NOT ISBLANK(LatestM), CALCULATE(SUM(fact_payroll_monthly[total_employer_cost_rm]), fact_payroll_monthly[pay_month] = LatestM))
+		formatString: "RM "#,##0
+		displayFolder: 02. Payroll & Cost
+		lineageTag: 29196960-92fd-5b90-9e2f-f9b6342d0b40
+
+	measure 'FY2026 Employer Cost (RM)' =
+			CALCULATE(SUM(fact_payroll_monthly[total_employer_cost_rm]), dim_date[year] = 2026)
+		formatString: "RM "#,##0
+		displayFolder: 02. Payroll & Cost
+		lineageTag: dbf442de-53fa-535f-a61a-3685be8069b0
+
+	measure 'Dept Annual Budget (RM)' =
+			SUM(dim_departments[annual_budget_rm])
+		formatString: "RM "#,##0
+		displayFolder: 02. Payroll & Cost
+		lineageTag: 3d6df3db-b4df-5fa9-80dc-c6abfb6b2c03
+
+	measure 'Budget Utilization (%)' =
+			DIVIDE([FY2026 Employer Cost (RM)], [Dept Annual Budget (RM)])
+		formatString: 0.0%
+		displayFolder: 02. Payroll & Cost
+		lineageTag: b8c37ae4-9fa3-5485-ab2a-23d94a953c05
+
+	measure 'Avg Cost per Employee' =
+			DIVIDE([Latest Monthly Employer Cost], [Paid Headcount (Monthly)])
+		formatString: "RM "#,##0
+		displayFolder: 02. Payroll & Cost
+		lineageTag: c82cee8a-fac3-514e-9913-bce9e6278374
+
+	measure 'Contract Count' =
+			COUNTROWS(fact_contracts)
+		formatString: #,##0
+		displayFolder: 03. Contracts & Attendance
+		lineageTag: aac90bda-3a1b-59fd-9ab4-7e80c24c41cd
+
+	measure 'Contracts Expiring <=30d' =
+			CALCULATE(COUNTROWS(fact_contracts), fact_contracts[contract_status] = "Expiring <=30 Days")
+		formatString: #,##0
+		displayFolder: 03. Contracts & Attendance
+		lineageTag: 101cef72-f428-5adb-a588-01d2afb6b298
+
+	measure 'Contracts Expiring <=90d' =
+			CALCULATE(COUNTROWS(fact_contracts), fact_contracts[contract_status] IN {"Expiring <=30 Days", "Expiring 31-90 Days"})
+		formatString: #,##0
+		displayFolder: 03. Contracts & Attendance
+		lineageTag: 98828e27-22c6-5448-898c-288403abc1bd
+
+	measure 'Days to Expiry (Expiring <=90d)' =
+			CALCULATE(MIN(fact_contracts[days_to_expiry]), fact_contracts[contract_status] IN {"Expiring <=30 Days", "Expiring 31-90 Days"})
+		formatString: 0" days"
+		displayFolder: 03. Contracts & Attendance
+		lineageTag: a9965cd9-d799-55ed-b77e-d0e1e6664552
+
+	measure 'Avg Attendance Rate (%)' =
+			VAR LatestM = MAX(fact_attendance_monthly[month_date])
+			RETURN
+			IF(NOT ISBLANK(LatestM), CALCULATE(AVERAGE(fact_attendance_monthly[attendance_rate_pct]), fact_attendance_monthly[month_date] = LatestM) / 100)
+		formatString: 0.0%
+		displayFolder: 03. Contracts & Attendance
+		lineageTag: 1c271d6d-db7c-534a-a875-cc702bb22ff0
+
+	column Placeholder
+		dataType: string
+		isHidden
+		lineageTag: 9fdeb79e-1bfd-567b-8cb8-0379281e8a8d
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+			let
+				Source = #table(type table [Placeholder = text], {})
+			in
+				Source
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Table

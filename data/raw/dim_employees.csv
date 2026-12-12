@@ -1,0 +1,281 @@
+employee_id,employee_name,gender,state_origin,office_location,dept_id,employment_type,job_grade,trainee_batch,hire_date,termination_date,status,is_synthetic
+EMP-0001,Michelle Lee,Female,W.P. Kuala Lumpur,Pulau Pinang,D07,Permanent,M2,Non-Trainee,2026-01-01,,Active,1
+EMP-0002,Vikram Lee,Male,Johor,Shah Alam,D03,Fixed-Term Contract,E2,Non-Trainee,2026-08-01,,Active,1
+EMP-0003,Luqman Ramasamy,Male,Pahang,Shah Alam,D06,Fixed-Term Contract,S1,Non-Trainee,2025-12-01,,Active,1
+EMP-0004,Haziq Wong,Male,Negeri Sembilan,Kuala Lumpur,D01,Fixed-Term Contract,E2,Non-Trainee,2024-06-01,2025-11-30,Contract Ended,1
+EMP-0005,Zul Hassan,Male,Sabah,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2026-01-01,,Active,1
+EMP-0006,Michelle Ooi,Female,Kedah,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0007,Rachel Ibrahim,Female,Pahang,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0008,Arvind Ng,Male,Negeri Sembilan,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-04-01,,Active,1
+EMP-0009,Pei Shan Chong,Female,Negeri Sembilan,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2025-10-01,,Active,1
+EMP-0010,Nadia Abdullah,Female,Pulau Pinang,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2026-09-01,,Active,1
+EMP-0011,Pei Shan Kitingan,Female,Melaka,Shah Alam,D03,Permanent,E1,Batch 2024-B,2024-08-01,,Active,1
+EMP-0012,Kavitha Lee,Female,Kelantan,Kuala Lumpur,D02,Permanent,S1,Non-Trainee,2025-06-01,,Active,1
+EMP-0013,Ryan Ooi,Male,Terengganu,Shah Alam,D03,Permanent,M2,Non-Trainee,2024-04-01,,Active,1
+EMP-0014,Praveen Kitingan,Male,Pulau Pinang,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2026-02-01,,Active,1
+EMP-0015,Arvind Rahman,Male,Pahang,Kuala Lumpur,D02,Permanent,M1,Non-Trainee,2025-09-01,,Active,1
+EMP-0016,Zul Ooi,Male,W.P. Kuala Lumpur,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2025-11-01,,Active,1
+EMP-0017,Ryan Ismail,Male,Johor,Kuala Lumpur,D01,Permanent,M1,Non-Trainee,2025-09-01,,Active,1
+EMP-0018,Siti Abdullah,Female,Sarawak,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2024-A,2024-02-01,2025-01-31,Contract Ended,1
+EMP-0019,Jia Wen Ismail,Female,Negeri Sembilan,Kuala Lumpur,D04,Permanent,E2,Non-Trainee,2026-10-01,,Active,1
+EMP-0020,Jun Hao Tan,Male,Pahang,Pulau Pinang,D07,Permanent,E1,Non-Trainee,2024-11-01,,Active,1
+EMP-0021,Michelle Subramaniam,Female,Kedah,Shah Alam,D06,Permanent,E1,Non-Trainee,2025-10-01,,Active,1
+EMP-0022,Aiman Yusof,Male,Pahang,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2024-08-01,,Active,1
+EMP-0023,Xin Yi Rahman,Female,Johor,Kuala Lumpur,D01,Permanent,M1,Non-Trainee,2026-10-01,,Active,1
+EMP-0024,Priya Razak,Female,Kelantan,Kuala Lumpur,D04,Permanent,S1,Non-Trainee,2024-01-01,2025-03-31,Resigned,1
+EMP-0025,Yasmin Salleh,Female,Terengganu,Johor Bahru,D08,Permanent,M1,Non-Trainee,2024-09-01,,Active,1
+EMP-0026,Kavitha Ramasamy,Female,Pulau Pinang,Kuala Lumpur,D02,Fixed-Term Contract,S1,Non-Trainee,2024-11-01,2026-04-30,Contract Ended,1
+EMP-0027,Hakim Ismail,Male,Johor,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2026-09-01,,Active,1
+EMP-0028,Mei Ling Rahman,Female,Selangor,Pulau Pinang,D07,Fixed-Term Contract,E1,Non-Trainee,2026-01-01,,Active,1
+EMP-0029,Jason Ibrahim,Male,Sabah,Shah Alam,D06,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0030,Hana Ooi,Female,Kedah,Kuala Lumpur,D01,Permanent,M2,Non-Trainee,2024-05-01,,Active,1
+EMP-0031,Siew Ping Wong,Female,Kelantan,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2024-01-01,,Active,1
+EMP-0032,Priya Goh,Female,Kedah,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2025-10-01,,Active,1
+EMP-0033,Siti Lee,Female,Pulau Pinang,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2024-09-01,2026-08-31,Contract Ended,1
+EMP-0034,Balqis Tan,Female,W.P. Kuala Lumpur,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2026-09-01,,Active,1
+EMP-0035,Irfan Goh,Male,W.P. Kuala Lumpur,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2026-01-01,,Active,1
+EMP-0036,Balqis Pillai,Female,Sarawak,Kuala Lumpur,D02,Permanent,M1,Non-Trainee,2026-02-01,,Active,1
+EMP-0037,Danish Razak,Male,Pulau Pinang,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2024-10-01,2025-12-31,Resigned,1
+EMP-0038,Farah Aziz,Female,Melaka,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0039,Sarah Ooi,Female,Melaka,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2026-05-01,,Active,1
+EMP-0040,Suresh Liew,Male,Melaka,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-04-01,,Active,1
+EMP-0041,Nabil Subramaniam,Male,Perak,Shah Alam,D03,Fixed-Term Contract,S1,Non-Trainee,2024-09-01,2026-08-31,Contract Ended,1
+EMP-0042,Dinesh Zainal,Male,Terengganu,Kuala Lumpur,D04,Fixed-Term Contract,E2,Non-Trainee,2026-05-01,,Active,1
+EMP-0043,Rachel Abdullah,Female,Johor,Shah Alam,D06,Permanent,E1,Batch 2024-B,2024-08-01,,Active,1
+EMP-0044,Chloe Hassan,Female,Kedah,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0045,Chloe Lajim,Female,Terengganu,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2024-02-01,2025-01-31,Contract Ended,1
+EMP-0046,Aina Goh,Female,Melaka,Kuala Lumpur,D04,Fixed-Term Contract,E2,Non-Trainee,2025-06-01,2026-05-31,Contract Ended,1
+EMP-0047,Chloe Krishnan,Female,W.P. Kuala Lumpur,Kuala Lumpur,D01,Permanent,E2,Non-Trainee,2025-06-01,,Active,1
+EMP-0048,Dinesh Subramaniam,Male,Kelantan,Shah Alam,D06,Permanent,E2,Non-Trainee,2026-04-01,,Active,1
+EMP-0049,Izzati Chong,Female,Sarawak,Shah Alam,D03,Fixed-Term Contract,S1,Non-Trainee,2024-06-01,2026-05-31,Contract Ended,1
+EMP-0050,Hakim Tan,Male,Selangor,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2024-B,2024-08-01,2025-07-31,Contract Ended,1
+EMP-0051,Suresh Wong,Male,Negeri Sembilan,Shah Alam,D06,Permanent,M1,Non-Trainee,2024-04-01,,Active,1
+EMP-0052,Syafiq Abdullah,Male,Pulau Pinang,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2024-B,2024-08-01,2025-07-31,Contract Ended,1
+EMP-0053,Dinesh Krishnan,Male,Melaka,Kuala Lumpur,D01,Fixed-Term Contract,E2,Non-Trainee,2026-10-01,,Active,1
+EMP-0054,Samuel Razak,Male,Pulau Pinang,Kuala Lumpur,D02,Fixed-Term Contract,S1,Non-Trainee,2026-04-01,2026-06-30,Resigned,1
+EMP-0055,Aiman Pillai,Male,Negeri Sembilan,Pulau Pinang,D07,Permanent,E1,Non-Trainee,2024-11-01,,Active,1
+EMP-0056,Shalini Krishnan,Female,Kedah,Pulau Pinang,D07,Permanent,E1,Non-Trainee,2025-04-01,,Active,1
+EMP-0057,Xin Yi Hassan,Female,Kelantan,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2024-02-01,2026-01-31,Contract Ended,1
+EMP-0058,Priya Ooi,Female,Selangor,Kuala Lumpur,D01,Permanent,M1,Non-Trainee,2025-10-01,,Active,1
+EMP-0059,Dinesh Rahman,Male,Negeri Sembilan,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0060,Pei Shan Chong,Female,Pulau Pinang,Kuala Lumpur,D05,Fixed-Term Contract,S1,Non-Trainee,2024-09-01,2025-08-31,Contract Ended,1
+EMP-0061,Ryan Lim,Male,W.P. Kuala Lumpur,Kuala Lumpur,D04,Permanent,E2,Non-Trainee,2024-05-01,,Active,1
+EMP-0062,Mei Ling Ooi,Female,W.P. Kuala Lumpur,Shah Alam,D03,Permanent,S1,Non-Trainee,2025-03-01,2025-10-31,Resigned,1
+EMP-0063,Wei Jie Ismail,Male,Johor,Kuala Lumpur,D05,Fixed-Term Contract,E2,Non-Trainee,2025-09-01,,Active,1
+EMP-0064,Syirah Chong,Female,Sabah,Shah Alam,D03,Permanent,E2,Non-Trainee,2025-10-01,,Active,1
+EMP-0065,Anitha Ng,Female,Pulau Pinang,Kuala Lumpur,D04,Permanent,M1,Non-Trainee,2026-04-01,2026-06-30,Resigned,1
+EMP-0066,Balqis Krishnan,Female,Selangor,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-06-01,2026-07-31,Resigned,1
+EMP-0067,Kavitha Krishnan,Female,Kedah,Shah Alam,D03,Fixed-Term Contract,E1,Non-Trainee,2024-06-01,2025-11-30,Contract Ended,1
+EMP-0068,Grace Lee,Female,Pahang,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2024-05-01,2025-10-31,Contract Ended,1
+EMP-0069,Ryan Rahman,Male,Sabah,Kuala Lumpur,D04,Permanent,M1,Non-Trainee,2024-06-01,,Active,1
+EMP-0070,Shalini Kitingan,Female,Sabah,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2025-04-01,,Active,1
+EMP-0071,Samuel Ismail,Male,Pulau Pinang,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2026-08-01,,Active,1
+EMP-0072,Kavitha Wong,Female,Pulau Pinang,Kuala Lumpur,D01,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0073,Rachel Ooi,Female,Selangor,Shah Alam,D03,Permanent,M1,Non-Trainee,2026-07-01,,Active,1
+EMP-0074,Jia Wen Tan,Female,Sabah,Pulau Pinang,D07,Fixed-Term Contract,E1,Non-Trainee,2024-05-01,2025-10-31,Contract Ended,1
+EMP-0075,Xin Yi Hassan,Female,Terengganu,Shah Alam,D03,Fixed-Term Contract,E1,Non-Trainee,2026-08-01,2026-10-31,Resigned,1
+EMP-0076,Michelle Lee,Female,W.P. Kuala Lumpur,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-09-01,,Active,1
+EMP-0077,Shalini Ooi,Female,Terengganu,Kuala Lumpur,D04,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0078,Sarah Hassan,Female,W.P. Kuala Lumpur,Shah Alam,D06,Permanent,S1,Non-Trainee,2025-11-01,,Active,1
+EMP-0079,Adrian Krishnan,Male,Kedah,Shah Alam,D06,Permanent,E1,Non-Trainee,2024-01-01,,Active,1
+EMP-0080,Shalini Ramasamy,Female,Sabah,Johor Bahru,D08,Permanent,E1,Non-Trainee,2024-03-01,,Active,1
+EMP-0081,Pei Shan Lee,Female,Pahang,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2026-10-01,,Active,1
+EMP-0082,Michelle Teoh,Female,Pahang,Pulau Pinang,D07,Fixed-Term Contract,E1,Non-Trainee,2025-02-01,2026-01-31,Contract Ended,1
+EMP-0083,Nurul Ramasamy,Female,Terengganu,Kuala Lumpur,D01,Fixed-Term Contract,E1,Non-Trainee,2025-06-01,,Active,1
+EMP-0084,Samuel Lim,Male,Kelantan,Shah Alam,D03,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0085,Boon Kiat Ramasamy,Male,Melaka,Kuala Lumpur,D02,Permanent,S1,Non-Trainee,2024-03-01,,Active,1
+EMP-0086,Dinesh Lim,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0087,Chloe Razak,Female,Sabah,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2024-03-01,,Active,1
+EMP-0088,Aina Ramasamy,Female,Perak,Shah Alam,D03,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0089,Mei Ling Razak,Female,Kelantan,Kuala Lumpur,D02,Permanent,S1,Non-Trainee,2026-08-01,,Active,1
+EMP-0090,Suresh Razak,Male,Johor,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,2026-01-31,Contract Ended,1
+EMP-0091,Pei Shan Ooi,Female,Sarawak,Kuala Lumpur,D04,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0092,Jia Wen Rahman,Female,Perak,Kuala Lumpur,D05,Fixed-Term Contract,S1,Non-Trainee,2024-04-01,2026-03-31,Contract Ended,1
+EMP-0093,Jun Hao Lajim,Male,Terengganu,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2024-02-01,,Active,1
+EMP-0094,Jun Hao Aziz,Male,Selangor,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2026-04-01,,Active,1
+EMP-0095,Luqman Razak,Male,Sarawak,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2025-03-01,,Active,1
+EMP-0096,Zhi Ming Lim,Male,Sarawak,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0097,Suresh Liew,Male,Kedah,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2024-A,2024-02-01,2025-01-31,Contract Ended,1
+EMP-0098,Jun Hao Goh,Male,Selangor,Kuala Lumpur,D02,Permanent,E1,Batch 2024-A,2024-02-01,,Active,1
+EMP-0099,Arvind Ooi,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0100,Anitha Lee,Female,Johor,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,2026-01-31,Contract Ended,1
+EMP-0101,Esther Kitingan,Female,Kedah,Shah Alam,D03,Permanent,S1,Non-Trainee,2026-05-01,,Active,1
+EMP-0102,Kelvin Yusof,Male,Kelantan,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2024-02-01,,Active,1
+EMP-0103,Siti Subramaniam,Female,W.P. Kuala Lumpur,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-07-01,,Active,1
+EMP-0104,Arvind Ibrahim,Male,Terengganu,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2025-08-01,,Active,1
+EMP-0105,Hana Lim,Female,Sabah,Shah Alam,D06,Permanent,S1,Non-Trainee,2026-02-01,,Active,1
+EMP-0106,Siti Rahman,Female,Selangor,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2026-06-01,,Active,1
+EMP-0107,Darren Nair,Male,Melaka,Shah Alam,D06,Fixed-Term Contract,S1,Non-Trainee,2024-10-01,2026-03-31,Contract Ended,1
+EMP-0108,Jason Abdullah,Male,Perak,Pulau Pinang,D07,Permanent,E1,Non-Trainee,2025-07-01,,Active,1
+EMP-0109,Jia Wen Ismail,Female,Pulau Pinang,Johor Bahru,D08,Permanent,M1,Non-Trainee,2024-07-01,,Active,1
+EMP-0110,Suresh Subramaniam,Male,Melaka,Pulau Pinang,D07,Permanent,S1,Non-Trainee,2025-02-01,,Active,1
+EMP-0111,Siew Ping Hassan,Female,Kedah,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2024-A,2024-02-01,2025-01-31,Contract Ended,1
+EMP-0112,Luqman Rahman,Male,Terengganu,Shah Alam,D03,Fixed-Term Contract,E1,Non-Trainee,2026-08-01,,Active,1
+EMP-0113,Mei Ling Lim,Female,Negeri Sembilan,Kuala Lumpur,D05,Permanent,E1,Non-Trainee,2026-09-01,,Active,1
+EMP-0114,Praveen Ibrahim,Male,Perak,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2025-12-01,2026-06-30,Resigned,1
+EMP-0115,Priya Zainal,Female,Pulau Pinang,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-05-01,2025-11-30,Resigned,1
+EMP-0116,Faris Lajim,Male,Melaka,Shah Alam,D06,Permanent,E2,Non-Trainee,2025-06-01,,Active,1
+EMP-0117,Shalini Bujang,Female,Negeri Sembilan,Johor Bahru,D08,Permanent,E1,Batch 2024-A,2024-02-01,,Active,1
+EMP-0118,Hana Lim,Female,W.P. Kuala Lumpur,Pulau Pinang,D07,Fixed-Term Contract,E1,Non-Trainee,2025-02-01,2026-01-31,Contract Ended,1
+EMP-0119,Faris Krishnan,Male,Sabah,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2026-02-01,,Active,1
+EMP-0120,Balqis Rahman,Female,Sarawak,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2024-B,2024-08-01,2025-07-31,Contract Ended,1
+EMP-0121,Nabil Teoh,Male,Sarawak,Kuala Lumpur,D04,Permanent,M1,Non-Trainee,2026-07-01,,Active,1
+EMP-0122,Anitha Subramaniam,Female,Pulau Pinang,Kuala Lumpur,D02,Permanent,M1,Non-Trainee,2024-02-01,,Active,1
+EMP-0123,Dinesh Lee,Male,Sabah,Kuala Lumpur,D04,Permanent,E1,Non-Trainee,2025-01-01,,Active,1
+EMP-0124,Grace Ismail,Female,Johor,Kuala Lumpur,D05,Permanent,E1,Non-Trainee,2024-06-01,,Active,1
+EMP-0125,Hakim Bujang,Male,Negeri Sembilan,Kuala Lumpur,D04,Permanent,E1,Non-Trainee,2025-07-01,,Active,1
+EMP-0126,Sarah Tan,Female,Sabah,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0127,Michelle Ooi,Female,Melaka,Shah Alam,D06,Permanent,M1,Non-Trainee,2026-04-01,,Active,1
+EMP-0128,Boon Kiat Kitingan,Male,Kelantan,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2024-03-01,,Active,1
+EMP-0129,Hakim Bujang,Male,Sarawak,Kuala Lumpur,D02,Permanent,S1,Non-Trainee,2026-02-01,,Active,1
+EMP-0130,Xin Yi Zainal,Female,W.P. Kuala Lumpur,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2024-A,2024-02-01,2025-01-31,Contract Ended,1
+EMP-0131,Siew Ping Salleh,Female,Terengganu,Kuala Lumpur,D04,Fixed-Term Contract,S1,Non-Trainee,2024-06-01,2025-11-30,Contract Ended,1
+EMP-0132,Mei Ling Lim,Female,W.P. Kuala Lumpur,Kuala Lumpur,D05,Permanent,M1,Non-Trainee,2026-02-01,,Active,1
+EMP-0133,Arvind Lim,Male,Pulau Pinang,Kuala Lumpur,D04,Permanent,S1,Non-Trainee,2024-05-01,,Active,1
+EMP-0134,Samuel Zainal,Male,Johor,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0135,Ryan Nair,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-08-01,,Active,1
+EMP-0136,Chloe Ooi,Female,Perak,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2025-10-01,,Active,1
+EMP-0137,Boon Kiat Lim,Male,Terengganu,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2025-10-01,,Active,1
+EMP-0138,Kavitha Wong,Female,Pahang,Shah Alam,D06,Permanent,M1,Non-Trainee,2024-12-01,,Active,1
+EMP-0139,Aina Subramaniam,Female,Pulau Pinang,Shah Alam,D06,Permanent,E2,Non-Trainee,2026-03-01,,Active,1
+EMP-0140,Syafiq Salleh,Male,Perak,Kuala Lumpur,D05,Permanent,M1,Non-Trainee,2025-03-01,,Active,1
+EMP-0141,Danish Zainal,Male,W.P. Kuala Lumpur,Pulau Pinang,D07,Permanent,S1,Non-Trainee,2026-06-01,,Active,1
+EMP-0142,Siti Rahman,Female,Selangor,Kuala Lumpur,D02,Fixed-Term Contract,S1,Non-Trainee,2025-03-01,2026-08-31,Contract Ended,1
+EMP-0143,Danish Goh,Male,Pahang,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0144,Irfan Lim,Male,Pulau Pinang,Kuala Lumpur,D05,Fixed-Term Contract,E2,Non-Trainee,2025-06-01,2026-05-31,Contract Ended,1
+EMP-0145,Adrian Hassan,Male,W.P. Kuala Lumpur,Shah Alam,D06,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0146,Haziq Teoh,Male,Perak,Shah Alam,D03,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0147,Mei Ling Subramaniam,Female,Pahang,Kuala Lumpur,D04,Permanent,E1,Batch 2024-B,2024-08-01,,Active,1
+EMP-0148,Zul Ng,Male,Sabah,Kuala Lumpur,D01,Permanent,E2,Non-Trainee,2024-02-01,2025-02-28,Resigned,1
+EMP-0149,Rachel Zainal,Female,Johor,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0150,Jun Hao Lim,Male,Negeri Sembilan,Shah Alam,D06,Fixed-Term Contract,E2,Non-Trainee,2024-09-01,2026-08-31,Contract Ended,1
+EMP-0151,Kah Wai Lim,Male,Johor,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-09-01,,Active,1
+EMP-0152,Danish Krishnan,Male,Kedah,Shah Alam,D03,Permanent,S1,Non-Trainee,2026-11-01,,Active,1
+EMP-0153,Irfan Ramasamy,Male,Terengganu,Johor Bahru,D08,Permanent,E1,Non-Trainee,2026-07-01,,Active,1
+EMP-0154,Aina Chong,Female,Perak,Kuala Lumpur,D05,Fixed-Term Contract,E1,Non-Trainee,2026-05-01,,Active,1
+EMP-0155,Darren Yusof,Male,Sarawak,Shah Alam,D06,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,,Active,1
+EMP-0156,Izzati Yusof,Female,Melaka,Kuala Lumpur,D05,Permanent,E1,Non-Trainee,2025-12-01,,Active,1
+EMP-0157,Shalini Ismail,Female,W.P. Kuala Lumpur,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2025-05-01,,Active,1
+EMP-0158,Jia Wen Rahman,Female,Selangor,Shah Alam,D06,Permanent,E1,Non-Trainee,2024-08-01,,Active,1
+EMP-0159,Kelvin Ramasamy,Male,Perak,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-01-01,,Active,1
+EMP-0160,Dinesh Ramasamy,Male,Kedah,Johor Bahru,D08,Permanent,E1,Non-Trainee,2024-04-01,2024-11-30,Resigned,1
+EMP-0161,Anitha Hassan,Female,Pahang,Kuala Lumpur,D04,Permanent,E1,Batch 2024-A,2024-02-01,,Active,1
+EMP-0162,Farah Goh,Female,Terengganu,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0163,Kah Wai Pillai,Male,Sarawak,Kuala Lumpur,D05,Permanent,E1,Non-Trainee,2025-11-01,,Active,1
+EMP-0164,Farah Goh,Female,Perak,Shah Alam,D03,Permanent,M1,Non-Trainee,2026-05-01,,Active,1
+EMP-0165,Jason Salleh,Male,Sarawak,Kuala Lumpur,D05,Permanent,E2,Non-Trainee,2024-11-01,,Active,1
+EMP-0166,Zul Ng,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-09-01,,Active,1
+EMP-0167,Xin Yi Salleh,Female,Terengganu,Pulau Pinang,D07,Fixed-Term Contract,E2,Non-Trainee,2026-08-01,,Active,1
+EMP-0168,Grace Bujang,Female,Negeri Sembilan,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2026-09-01,,Active,1
+EMP-0169,Aina Ismail,Female,Kelantan,Kuala Lumpur,D04,Permanent,S1,Non-Trainee,2025-04-01,,Active,1
+EMP-0170,Zul Krishnan,Male,Negeri Sembilan,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-04-01,,Active,1
+EMP-0171,Xin Yi Pillai,Female,Kelantan,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-09-01,,Active,1
+EMP-0172,Xin Yi Wong,Female,Melaka,Kuala Lumpur,D05,Fixed-Term Contract,E1,Non-Trainee,2026-10-01,,Active,1
+EMP-0173,Wei Jie Ramasamy,Male,Pahang,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2026-01-01,,Active,1
+EMP-0174,Aiman Lee,Male,Melaka,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2024-04-01,2025-03-31,Contract Ended,1
+EMP-0175,Jason Ng,Male,Sarawak,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2024-05-01,,Active,1
+EMP-0176,Luqman Pillai,Male,Pulau Pinang,Johor Bahru,D08,Fixed-Term Contract,S1,Non-Trainee,2024-03-01,2025-08-31,Contract Ended,1
+EMP-0177,Jun Hao Tan,Male,Selangor,Kuala Lumpur,D04,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0178,Zhi Ming Bujang,Male,Perak,Kuala Lumpur,D01,Graduate Trainee,GT-1,Batch 2024-B,2024-08-01,2025-07-31,Contract Ended,1
+EMP-0179,Danish Subramaniam,Male,Sabah,Pulau Pinang,D07,Fixed-Term Contract,E1,Non-Trainee,2026-01-01,,Active,1
+EMP-0180,Dinesh Rahman,Male,Johor,Kuala Lumpur,D02,Permanent,M1,Non-Trainee,2026-10-01,,Active,1
+EMP-0181,Hana Kitingan,Female,Perak,Pulau Pinang,D07,Permanent,S1,Non-Trainee,2026-10-01,,Active,1
+EMP-0182,Sarah Bujang,Female,Sarawak,Johor Bahru,D08,Permanent,E2,Non-Trainee,2026-01-01,,Active,1
+EMP-0183,Faris Hassan,Male,Negeri Sembilan,Kuala Lumpur,D01,Permanent,M1,Non-Trainee,2026-04-01,2026-07-31,Resigned,1
+EMP-0184,Irfan Salleh,Male,Terengganu,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2025-12-01,2026-04-30,Resigned,1
+EMP-0185,Jason Aziz,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,,Active,1
+EMP-0186,Rachel Ramasamy,Female,Melaka,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0187,Kelvin Lajim,Male,Perak,Shah Alam,D03,Permanent,E1,Non-Trainee,2026-03-01,,Active,1
+EMP-0188,Izzati Lee,Female,Kedah,Kuala Lumpur,D02,Permanent,M1,Non-Trainee,2026-02-01,2026-08-31,Resigned,1
+EMP-0189,Kah Wai Abdullah,Male,Sabah,Shah Alam,D03,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,,Active,1
+EMP-0190,Praveen Goh,Male,Kedah,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2025-11-01,,Active,1
+EMP-0191,Arvind Aziz,Male,Kedah,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0192,Rachel Yusof,Female,Perak,Shah Alam,D06,Fixed-Term Contract,E1,Non-Trainee,2026-08-01,,Active,1
+EMP-0193,Danish Subramaniam,Male,Sabah,Kuala Lumpur,D04,Fixed-Term Contract,E1,Non-Trainee,2024-08-01,2026-01-31,Contract Ended,1
+EMP-0194,Rachel Razak,Female,Kelantan,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2024-04-01,,Active,1
+EMP-0195,Nadia Rahman,Female,Kelantan,Shah Alam,D06,Fixed-Term Contract,E1,Non-Trainee,2026-05-01,,Active,1
+EMP-0196,Nabil Yusof,Male,Kedah,Kuala Lumpur,D01,Fixed-Term Contract,E1,Non-Trainee,2025-07-01,2026-06-30,Contract Ended,1
+EMP-0197,Shalini Ibrahim,Female,Pahang,Kuala Lumpur,D04,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0198,Zul Tan,Male,Kelantan,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2026-03-01,,Active,1
+EMP-0199,Suresh Tan,Male,Negeri Sembilan,Kuala Lumpur,D02,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0200,Rachel Wong,Female,Negeri Sembilan,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,2026-09-30,Resigned,1
+EMP-0201,Aiman Wong,Male,Sabah,Shah Alam,D03,Fixed-Term Contract,E2,Non-Trainee,2026-02-01,,Active,1
+EMP-0202,Balqis Krishnan,Female,Melaka,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,,Active,1
+EMP-0203,Mei Ling Ooi,Female,Terengganu,Shah Alam,D03,Permanent,E1,Non-Trainee,2025-10-01,2026-02-28,Resigned,1
+EMP-0204,Priya Lim,Female,Selangor,Pulau Pinang,D07,Permanent,E1,Non-Trainee,2025-12-01,,Active,1
+EMP-0205,Shalini Ibrahim,Female,Terengganu,Shah Alam,D06,Permanent,E2,Non-Trainee,2026-05-01,,Active,1
+EMP-0206,Adrian Lee,Male,Pahang,Kuala Lumpur,D02,Fixed-Term Contract,E1,Non-Trainee,2026-03-01,2026-06-30,Resigned,1
+EMP-0207,Yasmin Kitingan,Female,Johor,Kuala Lumpur,D01,Permanent,M1,Non-Trainee,2024-08-01,,Active,1
+EMP-0208,Izzati Tan,Female,Johor,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2024-07-01,,Active,1
+EMP-0209,Hana Kitingan,Female,Melaka,Shah Alam,D03,Graduate Trainee,GT-1,Batch 2025-A,2025-02-01,2026-01-31,Contract Ended,1
+EMP-0210,Arvind Lim,Male,Sabah,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-03-01,,Active,1
+EMP-0211,Shalini Ooi,Female,Pulau Pinang,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2024-10-01,,Active,1
+EMP-0212,Mei Ling Ooi,Female,Sarawak,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2026-04-01,,Active,1
+EMP-0213,Nadia Razak,Female,Kelantan,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2026-07-01,,Active,1
+EMP-0214,Kelvin Ibrahim,Male,Pahang,Johor Bahru,D08,Fixed-Term Contract,S1,Non-Trainee,2026-10-01,,Active,1
+EMP-0215,Balqis Pillai,Female,Melaka,Shah Alam,D06,Permanent,E1,Non-Trainee,2024-11-01,,Active,1
+EMP-0216,Anitha Lim,Female,Terengganu,Pulau Pinang,D07,Permanent,S1,Non-Trainee,2026-08-01,,Active,1
+EMP-0217,Zul Pillai,Male,Selangor,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0218,Haziq Aziz,Male,Terengganu,Kuala Lumpur,D01,Permanent,E2,Non-Trainee,2025-10-01,,Active,1
+EMP-0219,Shalini Wong,Female,Kelantan,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2024-08-01,2026-01-31,Contract Ended,1
+EMP-0220,Grace Abdullah,Female,Kelantan,Kuala Lumpur,D02,Fixed-Term Contract,E2,Non-Trainee,2026-01-01,,Active,1
+EMP-0221,Haziq Krishnan,Male,Sarawak,Johor Bahru,D08,Permanent,E2,Non-Trainee,2025-01-01,,Active,1
+EMP-0222,Anitha Yusof,Female,Johor,Kuala Lumpur,D04,Fixed-Term Contract,E1,Non-Trainee,2026-04-01,,Active,1
+EMP-0223,Farah Ooi,Female,Terengganu,Shah Alam,D06,Permanent,E2,Non-Trainee,2025-07-01,,Active,1
+EMP-0224,Divya Pillai,Female,Terengganu,Shah Alam,D03,Permanent,M2,Non-Trainee,2025-09-01,,Active,1
+EMP-0225,Vikram Ismail,Male,W.P. Kuala Lumpur,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2024-04-01,2024-06-30,Resigned,1
+EMP-0226,Hana Subramaniam,Female,Negeri Sembilan,Pulau Pinang,D07,Fixed-Term Contract,E2,Non-Trainee,2025-02-01,2026-07-31,Contract Ended,1
+EMP-0227,Mei Ling Lee,Female,Johor,Shah Alam,D03,Permanent,S1,Non-Trainee,2025-05-01,,Active,1
+EMP-0228,Dinesh Krishnan,Male,Terengganu,Shah Alam,D03,Permanent,E1,Batch 2024-A,2024-02-01,,Active,1
+EMP-0229,Praveen Lee,Male,Melaka,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2026-11-01,,Active,1
+EMP-0230,Pei Shan Lee,Female,Negeri Sembilan,Shah Alam,D06,Permanent,S1,Non-Trainee,2024-12-01,2026-05-31,Resigned,1
+EMP-0231,Danish Lim,Male,Terengganu,Kuala Lumpur,D01,Permanent,S1,Non-Trainee,2024-08-01,,Active,1
+EMP-0232,Aina Nair,Female,Negeri Sembilan,Kuala Lumpur,D04,Fixed-Term Contract,S1,Non-Trainee,2025-05-01,,Active,1
+EMP-0233,Xin Yi Ibrahim,Female,Selangor,Kuala Lumpur,D04,Permanent,E2,Non-Trainee,2025-07-01,,Active,1
+EMP-0234,Kah Wai Goh,Male,Johor,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-09-01,,Active,1
+EMP-0235,Dinesh Razak,Male,Negeri Sembilan,Kuala Lumpur,D02,Permanent,E1,Batch 2024-B,2024-08-01,,Active,1
+EMP-0236,Syirah Lim,Female,W.P. Kuala Lumpur,Shah Alam,D06,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0237,Priya Pillai,Female,Johor,Kuala Lumpur,D02,Permanent,S1,Non-Trainee,2025-12-01,,Active,1
+EMP-0238,Sarah Zainal,Female,Melaka,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2024-B,2024-08-01,2025-07-31,Contract Ended,1
+EMP-0239,Jason Lee,Male,Sarawak,Johor Bahru,D08,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0240,Nurul Hassan,Female,Negeri Sembilan,Kuala Lumpur,D04,Fixed-Term Contract,E2,Non-Trainee,2025-03-01,2026-08-31,Contract Ended,1
+EMP-0241,Zhi Ming Ibrahim,Male,Sabah,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2026-06-01,,Active,1
+EMP-0242,Adrian Yusof,Male,Pulau Pinang,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2025-11-01,,Active,1
+EMP-0243,Aiman Krishnan,Male,Sabah,Kuala Lumpur,D02,Permanent,E2,Non-Trainee,2025-10-01,,Active,1
+EMP-0244,Hana Abdullah,Female,Negeri Sembilan,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2026-08-01,,Active,1
+EMP-0245,Nadia Goh,Female,Kelantan,Johor Bahru,D08,Permanent,E2,Non-Trainee,2025-06-01,,Active,1
+EMP-0246,Faris Zainal,Male,Perak,Shah Alam,D06,Permanent,S1,Non-Trainee,2024-01-01,,Active,1
+EMP-0247,Nadia Liew,Female,Kelantan,Kuala Lumpur,D01,Fixed-Term Contract,E1,Non-Trainee,2025-05-01,,Active,1
+EMP-0248,Luqman Hassan,Male,Johor,Pulau Pinang,D07,Permanent,E1,Batch 2024-B,2024-08-01,,Active,1
+EMP-0249,Xin Yi Lajim,Female,Kelantan,Kuala Lumpur,D01,Graduate Trainee,GT-1,Batch 2026-B,2026-08-01,,Active,1
+EMP-0250,Adrian Aziz,Male,Kelantan,Kuala Lumpur,D05,Fixed-Term Contract,E2,Non-Trainee,2025-05-01,2026-04-30,Contract Ended,1
+EMP-0251,Kavitha Hassan,Female,Johor,Shah Alam,D06,Permanent,E2,Non-Trainee,2026-06-01,,Active,1
+EMP-0252,Aina Tan,Female,Perak,Kuala Lumpur,D02,Permanent,M2,Non-Trainee,2024-08-01,,Active,1
+EMP-0253,Michelle Tan,Female,Pahang,Pulau Pinang,D07,Fixed-Term Contract,S1,Non-Trainee,2024-09-01,2025-08-31,Contract Ended,1
+EMP-0254,Kavitha Chong,Female,W.P. Kuala Lumpur,Kuala Lumpur,D01,Fixed-Term Contract,E1,Non-Trainee,2026-06-01,,Active,1
+EMP-0255,Zhi Ming Zainal,Male,Kedah,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,2026-07-31,Contract Ended,1
+EMP-0256,Jason Zainal,Male,Kelantan,Kuala Lumpur,D04,Permanent,S1,Non-Trainee,2024-10-01,,Active,1
+EMP-0257,Danish Rahman,Male,Sarawak,Shah Alam,D03,Permanent,E1,Non-Trainee,2024-10-01,,Active,1
+EMP-0258,Chloe Nair,Female,W.P. Kuala Lumpur,Kuala Lumpur,D01,Permanent,E2,Non-Trainee,2024-12-01,,Active,1
+EMP-0259,Divya Rahman,Female,Negeri Sembilan,Kuala Lumpur,D01,Permanent,E2,Non-Trainee,2026-03-01,,Active,1
+EMP-0260,Farah Zainal,Female,Selangor,Kuala Lumpur,D05,Fixed-Term Contract,E2,Non-Trainee,2026-07-01,,Active,1
+EMP-0261,Priya Aziz,Female,Terengganu,Kuala Lumpur,D04,Permanent,E2,Non-Trainee,2025-08-01,2025-11-30,Resigned,1
+EMP-0262,Siew Ping Ng,Female,Perak,Kuala Lumpur,D04,Graduate Trainee,GT-1,Batch 2025-B,2025-08-01,,Active,1
+EMP-0263,Sarah Salleh,Female,Selangor,Kuala Lumpur,D04,Permanent,M1,Non-Trainee,2024-04-01,,Active,1
+EMP-0264,Suresh Ng,Male,Johor,Pulau Pinang,D07,Permanent,M1,Non-Trainee,2025-04-01,,Active,1
+EMP-0265,Nadia Rahman,Female,Johor,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2024-02-01,,Active,1
+EMP-0266,Yasmin Salleh,Female,Sarawak,Shah Alam,D03,Fixed-Term Contract,E2,Non-Trainee,2024-12-01,2025-11-30,Contract Ended,1
+EMP-0267,Anitha Salleh,Female,Johor,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2026-02-01,,Active,1
+EMP-0268,Hana Zainal,Female,W.P. Kuala Lumpur,Pulau Pinang,D07,Graduate Trainee,GT-1,Batch 2026-A,2026-02-01,,Active,1
+EMP-0269,Jia Wen Zainal,Female,W.P. Kuala Lumpur,Kuala Lumpur,D02,Permanent,E1,Non-Trainee,2025-07-01,2025-10-31,Resigned,1
+EMP-0270,Jason Salleh,Male,Selangor,Kuala Lumpur,D01,Permanent,E1,Non-Trainee,2024-12-01,,Active,1
+EMP-0271,Syafiq Lim,Male,Sarawak,Shah Alam,D03,Permanent,E1,Non-Trainee,2024-12-01,,Active,1
+EMP-0272,Nadia Zainal,Female,Terengganu,Kuala Lumpur,D04,Permanent,S1,Non-Trainee,2026-09-01,,Active,1
+EMP-0273,Priya Wong,Female,Kelantan,Shah Alam,D03,Fixed-Term Contract,E1,Non-Trainee,2026-01-01,2026-11-30,Resigned,1
+EMP-0274,Sarah Aziz,Female,W.P. Kuala Lumpur,Shah Alam,D06,Permanent,S1,Non-Trainee,2025-12-01,,Active,1
+EMP-0275,Darren Nair,Male,Pulau Pinang,Shah Alam,D03,Permanent,E2,Non-Trainee,2025-12-01,,Active,1
+EMP-0276,Mei Ling Rahman,Female,Pulau Pinang,Pulau Pinang,D07,Permanent,E2,Non-Trainee,2026-03-01,,Active,1
+EMP-0277,Wei Jie Aziz,Male,W.P. Kuala Lumpur,Shah Alam,D03,Fixed-Term Contract,E2,Non-Trainee,2025-07-01,2026-06-30,Contract Ended,1
+EMP-0278,Aina Nair,Female,Negeri Sembilan,Johor Bahru,D08,Permanent,E2,Non-Trainee,2026-06-01,,Active,1
+EMP-0279,Syirah Salleh,Female,Terengganu,Johor Bahru,D08,Fixed-Term Contract,E2,Non-Trainee,2024-04-01,2025-09-30,Contract Ended,1
+EMP-0280,Chloe Abdullah,Female,Selangor,Kuala Lumpur,D04,Permanent,E1,Non-Trainee,2024-03-01,,Active,1

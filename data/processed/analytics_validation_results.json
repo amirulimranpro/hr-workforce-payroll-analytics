@@ -1,0 +1,161 @@
+{
+  "as_of_date": "2026-12-01",
+  "row_counts": {
+    "dim_date.csv": 60,
+    "dim_departments.csv": 8,
+    "dim_employees.csv": 280,
+    "fact_contracts.csv": 280,
+    "fact_attendance_monthly.csv": 3789,
+    "fact_payroll_monthly.csv": 3789
+  },
+  "headline_kpis": {
+    "total_employees_ever": 280,
+    "active_headcount_dec2026": 208,
+    "active_by_type": {
+      "Permanent": 149,
+      "Graduate Trainee": 31,
+      "Fixed-Term Contract": 28
+    },
+    "dec2026_payroll_headcount": 208,
+    "dec2026_gross_payroll_rm": 1456316.62,
+    "dec2026_total_employer_cost_rm": 1628215.62,
+    "fy2026_total_employer_cost_rm": 18060836.26,
+    "contracts_expiring_30d": 1,
+    "contracts_expiring_90d_total": 24,
+    "hires_2026": 99,
+    "exits_2026": 42,
+    "avg_headcount_2026": 191.1,
+    "annual_turnover_rate_2026_pct": 21.98,
+    "avg_attendance_rate_dec2026_pct": 96.49
+  },
+  "dec2026_dept_costs": [
+    {
+      "dept_id": "D02",
+      "dept_name": "Software Engineering",
+      "active_headcount": 52,
+      "gross_pay_rm": 356384.18,
+      "total_employer_cost_rm": 398413.18
+    },
+    {
+      "dept_id": "D07",
+      "dept_name": "Operations & Supply Chain",
+      "active_headcount": 30,
+      "gross_pay_rm": 231310.81,
+      "total_employer_cost_rm": 258649.81
+    },
+    {
+      "dept_id": "D01",
+      "dept_name": "Data & Analytics",
+      "active_headcount": 27,
+      "gross_pay_rm": 209515.35,
+      "total_employer_cost_rm": 234371.35
+    },
+    {
+      "dept_id": "D06",
+      "dept_name": "Commercial & Sales",
+      "active_headcount": 24,
+      "gross_pay_rm": 160807.97,
+      "total_employer_cost_rm": 179813.97
+    },
+    {
+      "dept_id": "D03",
+      "dept_name": "IT Infrastructure & Ops",
+      "active_headcount": 21,
+      "gross_pay_rm": 151736.36,
+      "total_employer_cost_rm": 169715.36
+    },
+    {
+      "dept_id": "D04",
+      "dept_name": "Finance & Accounts",
+      "active_headcount": 23,
+      "gross_pay_rm": 150917.62,
+      "total_employer_cost_rm": 168714.62
+    },
+    {
+      "dept_id": "D08",
+      "dept_name": "Risk & Compliance",
+      "active_headcount": 16,
+      "gross_pay_rm": 98394.33,
+      "total_employer_cost_rm": 110029.33
+    },
+    {
+      "dept_id": "D05",
+      "dept_name": "Human Resources",
+      "active_headcount": 15,
+      "gross_pay_rm": 97250.0,
+      "total_employer_cost_rm": 108508.0
+    }
+  ],
+  "batch_summary": [
+    {
+      "trainee_batch": "Batch 2024-A",
+      "status": "Active",
+      "headcount": 4
+    },
+    {
+      "trainee_batch": "Batch 2024-A",
+      "status": "Contract Ended",
+      "headcount": 4
+    },
+    {
+      "trainee_batch": "Batch 2024-B",
+      "status": "Active",
+      "headcount": 5
+    },
+    {
+      "trainee_batch": "Batch 2024-B",
+      "status": "Contract Ended",
+      "headcount": 5
+    },
+    {
+      "trainee_batch": "Batch 2025-A",
+      "status": "Active",
+      "headcount": 9
+    },
+    {
+      "trainee_batch": "Batch 2025-A",
+      "status": "Contract Ended",
+      "headcount": 3
+    },
+    {
+      "trainee_batch": "Batch 2025-B",
+      "status": "Active",
+      "headcount": 4
+    },
+    {
+      "trainee_batch": "Batch 2025-B",
+      "status": "Contract Ended",
+      "headcount": 5
+    },
+    {
+      "trainee_batch": "Batch 2026-A",
+      "status": "Active",
+      "headcount": 12
+    },
+    {
+      "trainee_batch": "Batch 2026-A",
+      "status": "Resigned",
+      "headcount": 1
+    },
+    {
+      "trainee_batch": "Batch 2026-B",
+      "status": "Active",
+      "headcount": 6
+    },
+    {
+      "trainee_batch": "Non-Trainee",
+      "status": "Active",
+      "headcount": 168
+    },
+    {
+      "trainee_batch": "Non-Trainee",
+      "status": "Contract Ended",
+      "headcount": 33
+    },
+    {
+      "trainee_batch": "Non-Trainee",
+      "status": "Resigned",
+      "headcount": 21
+    }
+  ]
+}

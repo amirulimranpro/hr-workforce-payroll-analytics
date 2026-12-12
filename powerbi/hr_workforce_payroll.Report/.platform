@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "hr_workforce_payroll"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "02a4d6fb-9a8e-4583-bf24-20d5e32c76d8"
+  }
+}

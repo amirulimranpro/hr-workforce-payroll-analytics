@@ -1,0 +1,23 @@
+relationship e895e7e7-b37f-594b-95b8-097f3bcce8f1
+	fromColumn: dim_employees.dept_id
+	toColumn: dim_departments.dept_id
+
+relationship cea49839-3a4c-58c8-83a8-aa0378aa2976
+	fromColumn: fact_contracts.employee_id
+	toColumn: dim_employees.employee_id
+
+relationship f1fd47ba-a6e1-5011-a5e4-a95179101276
+	fromColumn: fact_payroll_monthly.employee_id
+	toColumn: dim_employees.employee_id
+
+relationship f8ba3d92-5073-535e-a7ac-4d3ac6379ace
+	fromColumn: fact_payroll_monthly.pay_month
+	toColumn: dim_date.date_key
+
+relationship 7543be7b-be2d-52de-b062-9f78e0292597
+	fromColumn: fact_attendance_monthly.employee_id
+	toColumn: dim_employees.employee_id
+
+relationship 1fd6fd17-cb6c-5af7-8fed-1263e385eb84
+	fromColumn: fact_attendance_monthly.month_date
+	toColumn: dim_date.date_key
