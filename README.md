@@ -41,13 +41,45 @@ Schema and provenance details: [`data/DATA_SOURCES.md`](data/DATA_SOURCES.md) an
 ---
 
 ## 4. Analysis and Dashboard
-1. **Excel Data Audit:** Validated employee headcount (`208` active), payroll arithmetic (`0.00` variance), and employee min/max pay outliers (`EMP-0184` `RM 21,000.00` vs. `EMP-0096` `RM 2,580.95` with 1 day unpaid leave) inside [`excel/hr_workforce_payroll_qa.xlsx`](excel/hr_workforce_payroll_qa.xlsx) ([data quality audit](docs/data_quality_report.md)).
-2. **SQL Analysis:** Verified `1:1` alignment between `3,789` attendance and payroll employee-month observations (`sql/03`) and queried MoM/YoY payroll growth (`LAG`), department FY2026 budget utilization (`RANK`), quarterly turnover, and contract expirations (`sql/04`–`05`).
-3. **Power BI Modelling:** Routed department filtering through `dim_employees` rather than adding a second active path to `fact_payroll_monthly` (avoiding diamond ambiguity), anchored monthly snapshots on `MAX(pay_month)`, and applied `KEEPFILTERS` so Graduate Trainee cohorts break down individually ([`powerbi/POWER_BI_GUIDE.md`](powerbi/POWER_BI_GUIDE.md)).
-4. **Dashboards:** Static snapshot reporting (As-Of `2026-12-01`) across three report pages:
+1. **Excel Data Audit:** Validated employee headcount (`208` active), payroll arithmetic (`0.00` variance), and employee min/max pay outliers (`EMP-0184` `RM 21,000.00` vs. `EMP-0096` `RM 2,580.95` with 1 day unpaid leave) inside [`excel/hr_workforce_payroll_qa.xlsx`](excel/hr_workforce_payroll_qa.xlsx) ([data quality audit](docs/data_quality_report.md) • [formula validation checks](screenshots/excel/01_data_quality_checks.jpg)).
+
+![Excel PivotTable — Graduate Trainee Cohort & Employee Status](screenshots/excel/02_pivottable_cohort_status.jpg)
+2. **Power BI Modelling & Report Pages:** Routed department filtering through `dim_employees` rather than adding a second active path to `fact_payroll_monthly` (avoiding diamond ambiguity), anchored monthly snapshots on `MAX(pay_month)`, and applied `KEEPFILTERS` so Graduate Trainee cohorts break down individually ([`powerbi/POWER_BI_GUIDE.md`](powerbi/POWER_BI_GUIDE.md)). Completed pages in `screenshots/powerbi/`:
    - [Page 1 — Workforce Overview](screenshots/powerbi/page1_workforce_overview.jpg)
    - [Page 2 — Payroll & Cost Analysis](screenshots/powerbi/page2_payroll_cost.jpg)
    - [Page 3 — Contract & Employee Monitoring](screenshots/powerbi/page3_contract_monitoring.jpg)
+3. **SQL Data Analysis:** Enforced relational constraints across all 6 tables ([`01_create_schema_and_tables.sql`](sql/01_create_schema_and_tables.sql), [`02_load_data.sql`](sql/02_load_data.sql)), verified `1:1` alignment across `3,789` attendance and payroll employee-month observations ([`03_data_validation_checks.sql`](sql/03_data_validation_checks.sql)), and analysed headcount, payroll trends, budget utilization, and expiring contracts in [`04_exploratory_analysis.sql`](sql/04_exploratory_analysis.sql) and [`05_business_analysis_queries.sql`](sql/05_business_analysis_queries.sql).
+
+Example query from [`sql/05_business_analysis_queries.sql`](sql/05_business_analysis_queries.sql) ranking FY2026 departmental employer costs and budget utilization using a CTE and window ranking functions:
+
+```sql
+WITH fy26_dept AS (
+    SELECT
+        p.dept_id,
+        SUM(p.gross_pay_rm)            AS fy26_gross_rm,
+        SUM(p.total_employer_cost_rm)  AS fy26_total_cost_rm,
+        SUM(CASE WHEN p.pay_month = '2026-12-01' THEN p.total_employer_cost_rm ELSE 0 END) AS dec26_cost_rm,
+        COUNT(DISTINCT CASE WHEN p.pay_month = '2026-12-01' THEN p.employee_id END)        AS dec26_headcount
+    FROM fact_payroll_monthly p
+    WHERE YEAR(p.pay_month) = 2026
+    GROUP BY p.dept_id
+)
+SELECT
+    ROW_NUMBER() OVER (ORDER BY f.fy26_total_cost_rm DESC)                      AS row_num,
+    RANK() OVER (ORDER BY f.fy26_total_cost_rm DESC)                            AS cost_rank,
+    DENSE_RANK() OVER (ORDER BY f.fy26_total_cost_rm DESC)                      AS cost_dense_rank,
+    d.dept_name,
+    d.division,
+    f.dec26_headcount,
+    ROUND(f.dec26_cost_rm, 2)                                                   AS dec26_employer_cost_rm,
+    ROUND(f.fy26_total_cost_rm, 2)                                              AS fy26_employer_cost_rm,
+    d.annual_budget_rm,
+    ROUND(f.fy26_total_cost_rm / d.annual_budget_rm * 100, 1)                   AS budget_utilization_pct,
+    ROUND(f.dec26_cost_rm / f.dec26_headcount, 2)                               AS avg_monthly_cost_per_head_rm
+FROM fy26_dept f
+JOIN dim_departments d ON f.dept_id = d.dept_id
+ORDER BY cost_rank;
+```
 
 ---
 
@@ -100,7 +132,8 @@ hr-workforce-payroll-analytics/
 ├── powerbi/                  # PBIP/TMDL/PBIR project, theme & POWER_BI_GUIDE.md
 ├── python/                   # Synthetic data generator script & requirements.txt
 ├── screenshots/
-│   └── powerbi/              # Verified Power BI screenshots (Pages 1-3)
+│   ├── excel/                # Excel formula validation & PivotTable screenshots
+│   └── powerbi/              # Verified Power BI report screenshots (Pages 1-3)
 ├── sql/                      # MySQL 8 schema, relative load script, validation & analysis queries
 └── README.md
 ```
